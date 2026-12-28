@@ -1,5 +1,10 @@
 name: Microservices Kubernetes
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        type: boolean
+        default: true
 permissions:
   contents: read
   packages: write
@@ -21,6 +26,7 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Tester et publier les images
+        if: inputs.rebuild
         run: |
           command -v skopeo || (sudo apt-get update && sudo apt-get install -y skopeo)
           for item in user:1.0 product:1.0 order:1.0 user:1.1; do
@@ -57,4 +63,5 @@ jobs:
         with:
           name: captures
           path: captures/
+
 

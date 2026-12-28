@@ -43,8 +43,9 @@ comm -13 captures/avant.txt captures/apres.txt | grep user-service
 k describe deployment user-service > captures/deployment.txt
 d=deployment/user-service
 k set image "$d" user-service=ghcr.io/ilhamayouchi/tp17devops/user-service:1.1
-while ! k rollout status "$d" --timeout=2s; do
-  curl -fsS --max-time 5 "$url/users" | jq -e '.[0].id==1'
+while [[ $(k get "$d" -o jsonpath='{.status.updatedReplicas}:{.status.readyReplicas}:{.status.replicas}:{.status.observedGeneration}') != "2:2:2:$(k get "$d" -o jsonpath='{.metadata.generation}')" ]]; do
+  sleep 2
+  curl -fsS --retry 3 --retry-all-errors --retry-delay 1 --max-time 6 "$url/users" | jq -e '.[0].id==1'
   if (( SECONDS > 600 )); then exit 1; fi
 done
 ready user 2
@@ -64,3 +65,4 @@ k get pods -l app=user-service -o jsonpath='{.items[*].spec.containers[*].image}
 echo
 k get events --sort-by=.lastTimestamp > captures/events.txt
 k delete pod temp-curl --wait=false
+
