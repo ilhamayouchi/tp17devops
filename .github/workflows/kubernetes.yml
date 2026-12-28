@@ -22,6 +22,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Tester et publier les images
         run: |
+          command -v skopeo || (sudo apt-get update && sudo apt-get install -y skopeo)
           for item in user:1.0 product:1.0 order:1.0 user:1.1; do
             svc="${item%:*}-service"
             tag="${item#*:}"
@@ -31,7 +32,8 @@ jobs:
             docker run -d --name demo -p "127.0.0.1:$port:$port" "$image"
             curl -fsS --retry 40 --retry-all-errors --retry-delay 1 "localhost:$port/actuator/health" | jq -e '.status=="UP"'
             docker rm -f demo
-            docker push "$image"
+            docker save -o /tmp/service.tar "$image"
+            skopeo copy --retry-times 3 --authfile "$HOME/.docker/config.json" docker-archive:/tmp/service.tar "docker://$image"
           done
       - uses: medyagh/setup-minikube@latest
         with:
@@ -55,3 +57,4 @@ jobs:
         with:
           name: captures
           path: captures/
+
