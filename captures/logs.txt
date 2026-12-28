@@ -1,0 +1,46 @@
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 
+[pod/user-service-6cf5c4754b-h7lt5/user-service]   .   ____          _            __ _ _
+[pod/user-service-6cf5c4754b-h7lt5/user-service]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[pod/user-service-6cf5c4754b-h7lt5/user-service] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[pod/user-service-6cf5c4754b-h7lt5/user-service]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[pod/user-service-6cf5c4754b-h7lt5/user-service]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[pod/user-service-6cf5c4754b-h7lt5/user-service]  =========|_|==============|___/=/_/_/_/
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 
+[pod/user-service-6cf5c4754b-h7lt5/user-service]  :: Spring Boot ::               (v3.5.12)
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:07.531Z  INFO 1 --- [user-service] [           main] c.example.user.UserServiceApplication    : Starting UserServiceApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app/app.jar started by ? in /app)
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:07.544Z  INFO 1 --- [user-service] [           main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:12.154Z  INFO 1 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:12.221Z  INFO 1 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:12.222Z  INFO 1 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:12.619Z  INFO 1 --- [user-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:12.631Z  INFO 1 --- [user-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4860 ms
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:14.611Z  INFO 1 --- [user-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:14.768Z  INFO 1 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:14.816Z  INFO 1 --- [user-service] [           main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 9.403 seconds (process running for 11.064)
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:15.178Z  INFO 1 --- [user-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:15.178Z  INFO 1 --- [user-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+[pod/user-service-6cf5c4754b-h7lt5/user-service] 2026-12-28T14:34:15.179Z  INFO 1 --- [user-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[pod/user-service-6cf5c4754b-hngp5/user-service] 
+[pod/user-service-6cf5c4754b-hngp5/user-service]   .   ____          _            __ _ _
+[pod/user-service-6cf5c4754b-hngp5/user-service]  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+[pod/user-service-6cf5c4754b-hngp5/user-service] ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+[pod/user-service-6cf5c4754b-hngp5/user-service]  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+[pod/user-service-6cf5c4754b-hngp5/user-service]   '  |____| .__|_| |_|_| |_\__, | / / / /
+[pod/user-service-6cf5c4754b-hngp5/user-service]  =========|_|==============|___/=/_/_/_/
+[pod/user-service-6cf5c4754b-hngp5/user-service] 
+[pod/user-service-6cf5c4754b-hngp5/user-service]  :: Spring Boot ::               (v3.5.12)
+[pod/user-service-6cf5c4754b-hngp5/user-service] 
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:06.675Z  INFO 1 --- [user-service] [           main] c.example.user.UserServiceApplication    : Starting UserServiceApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app/app.jar started by ? in /app)
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:06.689Z  INFO 1 --- [user-service] [           main] c.example.user.UserServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:11.216Z  INFO 1 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:11.245Z  INFO 1 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:11.247Z  INFO 1 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:11.499Z  INFO 1 --- [user-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:11.508Z  INFO 1 --- [user-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4596 ms
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:13.831Z  INFO 1 --- [user-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:14.034Z  INFO 1 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:14.061Z  INFO 1 --- [user-service] [           main] c.example.user.UserServiceApplication    : Started UserServiceApplication in 9.135 seconds (process running for 11.113)
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:15.168Z  INFO 1 --- [user-service] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:15.168Z  INFO 1 --- [user-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+[pod/user-service-6cf5c4754b-hngp5/user-service] 2026-12-28T14:34:15.173Z  INFO 1 --- [user-service] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms

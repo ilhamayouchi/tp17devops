@@ -1,0 +1,132 @@
+Kubernetes control plane is running at https://192.168.49.2:8443
+CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
+
+To further debug and diagnose cluster problems, use 'kubectl cluster-info dump'.
+NAME       STATUS   ROLES           AGE   VERSION
+minikube   Ready    control-plane   30s   v1.37.0
+configmap/service-urls created
+configmap/service-urls unchanged
+namespace/microservices-lab unchanged
+deployment.apps/order-service created
+service/order-service created
+deployment.apps/product-service created
+service/product-service created
+deployment.apps/user-service created
+service/user-service-gateway created
+service/user-service created
+Waiting for deployment "user-service" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "user-service" rollout to finish: 1 of 2 updated replicas are available...
+deployment "user-service" successfully rolled out
+true
+deployment "product-service" successfully rolled out
+true
+deployment "order-service" successfully rolled out
+true
+NAME                                  READY   STATUS    RESTARTS   AGE   IP           NODE       NOMINATED NODE   READINESS GATES
+pod/order-service-56cdbd766d-nbjfn    1/1     Running   0          29s   10.244.0.3   minikube   <none>           <none>
+pod/order-service-56cdbd766d-z59s8    1/1     Running   0          29s   10.244.0.4   minikube   <none>           <none>
+pod/product-service-8f59865fb-45vg2   1/1     Running   0          29s   10.244.0.5   minikube   <none>           <none>
+pod/product-service-8f59865fb-gvvf7   1/1     Running   0          29s   10.244.0.7   minikube   <none>           <none>
+pod/user-service-6cf5c4754b-h7lt5     1/1     Running   0          29s   10.244.0.6   minikube   <none>           <none>
+pod/user-service-6cf5c4754b-hngp5     1/1     Running   0          29s   10.244.0.8   minikube   <none>           <none>
+
+NAME                              READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS        IMAGES                                                SELECTOR
+deployment.apps/order-service     2/2     2            2           29s   order-service     ghcr.io/ilhamayouchi/tp17devops/order-service:1.0     app=order-service
+deployment.apps/product-service   2/2     2            2           29s   product-service   ghcr.io/ilhamayouchi/tp17devops/product-service:1.0   app=product-service
+deployment.apps/user-service      2/2     2            2           29s   user-service      ghcr.io/ilhamayouchi/tp17devops/user-service:1.0      app=user-service
+
+NAME                           TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE   SELECTOR
+service/order-service          ClusterIP   10.102.134.192   <none>        8083/TCP       29s   app=order-service
+service/product-service        ClusterIP   10.107.66.14     <none>        8082/TCP       29s   app=product-service
+service/user-service           ClusterIP   10.104.182.153   <none>        8081/TCP       29s   app=user-service
+service/user-service-gateway   NodePort    10.105.26.247    <none>        80:30081/TCP   29s   app=user-service
+pod/temp-curl created
+pod/temp-curl condition met
+[
+  {
+    "id": 1,
+    "name": "Jean Dupont",
+    "email": "jean@example.com"
+  }
+]
+[
+  {
+    "id": 1,
+    "name": "Ordinateur Portable",
+    "price": 1200.00
+  }
+]
+[]
+{
+  "id": 1,
+  "userId": 1,
+  "productId": 1,
+  "createdAt": "2026-12-28T14:34:27.685840986"
+}
+true
+deployment.apps/product-service scaled
+Waiting for deployment spec update to be observed...
+Waiting for deployment "product-service" rollout to finish: 2 out of 4 new replicas have been updated...
+Waiting for deployment "product-service" rollout to finish: 2 out of 4 new replicas have been updated...
+Waiting for deployment "product-service" rollout to finish: 2 of 4 updated replicas are available...
+Waiting for deployment "product-service" rollout to finish: 3 of 4 updated replicas are available...
+deployment "product-service" successfully rolled out
+true
+NAME              READY   UP-TO-DATE   AVAILABLE   AGE
+order-service     2/2     2            2           44s
+product-service   4/4     4            4           44s
+user-service      2/2     2            2           44s
+true
+deployment.apps/product-service scaled
+deployment "product-service" successfully rolled out
+true
+NAME              READY   UP-TO-DATE   AVAILABLE   AGE
+order-service     2/2     2            2           48s
+product-service   1/1     1            1           48s
+user-service      2/2     2            2           48s
+true
+pod "user-service-6cf5c4754b-h7lt5" deleted from microservices-lab namespace
+[
+  {
+    "id": 1,
+    "name": "Jean Dupont",
+    "email": "jean@example.com"
+  }
+]
+pod/user-service-6cf5c4754b-h7lt5 condition met
+Waiting for deployment "user-service" rollout to finish: 1 of 2 updated replicas are available...
+deployment "user-service" successfully rolled out
+true
+pod/user-service-6cf5c4754b-nj4ww
+deployment.apps/user-service image updated
+true
+true
+true
+true
+true
+true
+true
+true
+deployment "user-service" successfully rolled out
+true
+true
+Simulation HTTP 500
+deployment.apps/user-service rolled back
+Waiting for deployment "user-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "user-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "user-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "user-service" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "user-service" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "user-service" rollout to finish: 1 old replicas are pending termination...
+deployment "user-service" successfully rolled out
+true
+{
+  "version": "1.0"
+}
+deployment.apps/user-service 
+REVISION  CHANGE-CAUSE
+2         <none>
+3         <none>
+
+ghcr.io/ilhamayouchi/tp17devops/user-service:1.1 ghcr.io/ilhamayouchi/tp17devops/user-service:1.0 ghcr.io/ilhamayouchi/tp17devops/user-service:1.0
+pod "temp-curl" deleted from microservices-lab namespace
